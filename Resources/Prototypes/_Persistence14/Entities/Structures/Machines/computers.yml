@@ -181,8 +181,8 @@
   - type: Computer
     board: InvoicePrinterCircuitboard
   - type: PointLight
-    radius: 1.5
-    energy: 1.6
+    radius: 2.5
+    energy: 0.5
     color: "#00FF00"
 
 # Requisitions Console — a staff-run ordering terminal that links to nearby printing machines
