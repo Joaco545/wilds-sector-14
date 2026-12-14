@@ -1505,7 +1505,7 @@
   - type: Sprite
     state: supply
   - type: MachineBoard
-    prototype: SalvageMagnetAnchored
+    prototype: SalvageMagnet
     stackRequirements:
       Manipulator: 4
       Steel: 5
