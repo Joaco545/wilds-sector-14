@@ -101,9 +101,9 @@
   - type: Computer
     board: StationModComputerCircuitboard
   - type: PointLight
-    radius: 1.5
-    energy: 1.6
-    color: "#00FF00"
+    radius: 2.5
+    energy: 1
+    color: "#FFFFFF"
   - type: AccessReader
     access: []
 
