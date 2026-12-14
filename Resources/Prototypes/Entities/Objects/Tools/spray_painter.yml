@@ -47,6 +47,7 @@
     decalWhitelist:
     - station
     - markings
+    - syndicate # Wilds Sector 14
     decalBlacklist:
     - dirty
   - type: StaticPrice
