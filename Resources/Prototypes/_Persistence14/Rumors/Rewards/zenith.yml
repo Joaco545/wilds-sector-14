@@ -38,3 +38,13 @@
     sprite: Objects/Misc/bureaucracy.rsi
     state: paper_dotmatrix_words
     color: Green
+
+- type: rumorReward
+  id: SolarSpacerHardsuit
+  name: Solar Spacer Hardsuit Bundle
+  description: "Solar Legion higherups found the designs for a new hardsuit in their files. This hardsuit is the perfect reward for those loyal enough to brave the Threshold. All for One, One for All."
+  price: 30000
+  product: SLSpacerHardsuitBundle
+  icon:
+    sprite: _Persistence14/Clothing/OuterClothing/Hardsuits/solarspacer.rsi
+    state: icon
