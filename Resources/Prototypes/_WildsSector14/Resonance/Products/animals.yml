@@ -6,6 +6,7 @@
   unique: false
   productType: Product
   product: CrateNPCIan
+  broadcastMessage: resonance-product-ian-purchased
   icon:
     sprite: Mobs/Pets/corgi.rsi
     state: ian

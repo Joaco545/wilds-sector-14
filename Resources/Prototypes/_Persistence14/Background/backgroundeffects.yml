@@ -63,8 +63,8 @@
     Zenith: 200
   extraFactionRumors:
     Zenith: 1
-  codexEntries:
-    - Zenith101
+  #codexEntries:
+  #  - Zenith101
 
 - type: backgroundEffect
   id: TraitOriginGreen
@@ -77,8 +77,8 @@
     Green: 200
   extraFactionRumors:
     Green: 1
-  codexEntries:
-    - Green101
+  #codexEntries:
+  #  - Green101
 
 - type: backgroundEffect
   id: TraitOriginMarine
@@ -91,8 +91,8 @@
     Marines: 200
   extraFactionRumors:
     Marines: 1
-  codexEntries:
-    - Marine101
+  #codexEntries:
+  #  - Marine101
 
 
 - type: backgroundEffect
@@ -106,8 +106,8 @@
     Precursor: 200
   extraFactionRumors:
     Precursor: 1
-  codexEntries:
-    - Precursor101
+  #codexEntries:
+  #  - Precursor101
 
 - type: backgroundEffect
   id: TraitOriginShadow
@@ -120,8 +120,8 @@
     Shadow: 200
   extraFactionRumors:
     Shadow: 1
-  codexEntries:
-    - Shadow101
+  #codexEntries:
+  #  - Shadow101
 
 
 - type: backgroundEffect
@@ -143,8 +143,8 @@
 - type: backgroundEffect
   id: MotiveSecretKnowledge
   description: "[color=green]You will unlock a Codex entry."
-  codexEntries:
-    - Shadow102
+  #codexEntries:
+  #  - Shadow102
 
 - type: backgroundEffect
   id: MotiveFriendship
@@ -154,5 +154,5 @@
 - type: backgroundEffect
   id: MotiveEnlightenment
   description: "[color=green]You will unlock a Codex entry."
-  codexEntries:
-    - Luminal101
+  #codexEntries:
+  #  - Luminal101

@@ -1842,6 +1842,7 @@
 
 - type: construction
   id: TitaniumWindow
+  name: titanium-window
   graph: Window
   startNode: start
   targetNode: titaniumWindow
@@ -1856,7 +1857,7 @@
 
 - type: construction
   id: TitaniumWindowDiagonal
-  name: titanium diagonal window
+  name: titanium-diagonal-window
   graph: WindowDiagonal
   startNode: start
   targetNode: titaniumWindowDiagonal
@@ -1870,7 +1871,7 @@
 
 - type: construction
   id: TitaniumWallDiagonal
-  name: titanium diagonal wall
+  name: titanium-diagonal-wall
   graph: GirderDiagonal
   startNode: start
   targetNode: titaniumWallDiagonal
@@ -1883,6 +1884,7 @@
     - !type:TileNotBlocked
 
   # Wilds Sector 14 - End
+
 - type: construction
   id: PosterBlank
   graph: PosterGraph

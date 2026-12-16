@@ -1671,8 +1671,9 @@
   - type: Construction
     graph: GirderDiagonal
     node: titaniumWallDiagonal
-  - type: Damageable
+  - type: Injurable
     damageContainer: StructuralInorganic
+  - type: Damageable
     damageModifierSet: StructuralMetallicStrong
   - type: Destructible
     thresholds:

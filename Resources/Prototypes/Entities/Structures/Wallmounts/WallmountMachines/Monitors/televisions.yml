@@ -40,7 +40,6 @@
     castShadows: false #SL lighting optimization
   - type: Damageable
     damageModifierSet: GlassMod
-    castShadows: false #SL lighting optimization
   - type: Destructible
     thresholds:
     - trigger:

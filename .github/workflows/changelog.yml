@@ -25,7 +25,7 @@ jobs:
         env:
           REPO: ${{ github.repository }}
           CHANGELOG_REPO_PATH: Resources/Changelog
-          PRIMARY_CHANGELOG: Persistence
+          PRIMARY_CHANGELOG: Wilds
           EXTRA_CATEGORIES: Admin,Rules
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: ss14-changelog update -d Resources/Changelog -s ${{ github.event.before }}
@@ -41,6 +41,6 @@ jobs:
             # into staging-stable). Rebase onto the remote tip so the push is a
             # fast-forward instead of being rejected as non-up-to-date.
             git fetch origin
-            git rebase origin/staging-stable
-            git push origin staging-stable
+            git rebase origin/working
+            git push origin working
           }
