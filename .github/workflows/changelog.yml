@@ -2,7 +2,7 @@ name: Update Changelog
 
 on:
   push:
-    branches: [staging-stable]
+    branches: [ working ]
 
 permissions:
   contents: write
