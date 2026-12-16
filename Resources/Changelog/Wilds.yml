@@ -1,2 +1,9 @@
 AdminOnly: false
-order: 1
+Order: 0
+Entries:
+- author: Admin
+  changes:
+      - message: Initial changelog
+        type: Add
+  id: 1
+  time: '2026-12-16'
