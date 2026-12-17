@@ -1,9 +1,16 @@
 AdminOnly: false
-Order: 0
 Entries:
 - author: Admin
   changes:
-      - message: Initial changelog
-        type: Add
+  - message: Initial changelog
+    type: Add
   id: 1
   time: '2026-12-16'
+- author: Nitro2030ce
+  changes:
+  - message: examineable drains
+    type: Tweak
+  id: 2
+  time: '2026-12-17T12:21:50.0000000+00:00'
+  url: https://github.com/Nitro2030ce/wilds-sector-14/pull/6
+Order: 0
