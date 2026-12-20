@@ -280,9 +280,9 @@
     containers:
       entity_storage:
         id: AirGrenade
-        amount: 9 # Wilds Station - More Air Grenades
+        amount: 9 # Wilds Sector - More Air Grenades
 
-# Wilds Station 14 - More Air Grenades
+# Wilds Sector 14 - More Air Grenades
 
 - type: entity
   parent: CrateEngineering
@@ -296,4 +296,4 @@
         id: AirGrenade
         amount: 30
 
-# Wilds Station 14 - End
+# Wilds Sector 14 - End
